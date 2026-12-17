@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f4f1ec;
+  --color-ink: #1c1a17;
+  --color-muted: #6b655c;
+  --color-accent: #b5652b;
+  --color-line: #d9d2c7;
+  --font-display: var(--font-fraunces), serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --animate-slide: slide 2.8s ease-in-out infinite;
+  @keyframes slide {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(300%); }
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-paper: #161412;
+    --color-ink: #f1ece4;
+    --color-muted: #a39a8d;
+    --color-accent: #d98a4e;
+    --color-line: #2e2a25;
+  }
+}
+
+body {
+  @apply bg-paper text-ink font-sans antialiased;
+}
